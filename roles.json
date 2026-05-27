@@ -1,0 +1,7 @@
+[
+  {"role_id": "S4_MM_USER", "role_name": "MM Module User", "description": "Materials Management - create purchase orders, manage vendors, inventory management"},
+  {"role_id": "S4_SD_USER", "role_name": "SD Module User", "description": "Sales and Distribution - manage sales orders, pricing, shipping"},
+  {"role_id": "S4_FI_USER", "role_name": "FI Module User", "description": "Financial Accounting - accounts payable, accounts receivable, general ledger"},
+  {"role_id": "S4_PP_USER", "role_name": "PP Module User", "description": "Production Planning - work orders, routings, capacity planning"},
+  {"role_id": "S4_CO_USER", "role_name": "CO Module User", "description": "Controlling - cost centers, internal orders, profit center accounting"}
+]
